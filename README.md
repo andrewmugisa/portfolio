@@ -2,6 +2,8 @@
 
 A centralized tracking repository for my engineering, automation, and software development projects. This portfolio spans hardware integration, network automation, fintech, and full-stack applications.
 
+https://andrewmugisa.github.io/portfolio/
+
 ---
 
 ## 🚀 Active & Scheduled Projects
