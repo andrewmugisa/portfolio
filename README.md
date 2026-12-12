@@ -33,6 +33,7 @@ https://andrewmugisa.github.io/portfolio/
 | **traditional telephone to online call reception** | Telecom & VoIP | ☎️ Concept Phase |
 | **autonomous car with obstacle detection** | Robotics & IoT | 🏎️ Concept Phase |
 | **bit coin trading bot** | Fintech & Algorithmic | 📈 Concept Phase |
+| **Geotheron** | AI & Geospatial Intelligence | 💡 Concept / In Development |
 
 ---
 
