@@ -85,7 +85,25 @@ const projects = [
     alt: "Mazda Remote starter project preview",
     link: "",
   },
-
+  {
+  title: "Geotheron",
+  category: "python",
+  completed: "In Development",
+  description:
+    "An intelligent geographic search and reconstruction system that combines AI, spatial algorithms and geographic datasets to identify locations from multiple clues. Designed to support complex location searches, historical landmark analysis and evidence-based geographic reconstruction.",
+  tech: [
+    "Python",
+    "PostgreSQL",
+    "PostGIS",
+    "AI",
+    "GIS",
+    "Spatial Algorithms"
+  ],
+  image: "images/geotheron.svg",
+  alt: "Geotheron project preview",
+  link: "",
+},
+  
   // ===== BACKLOG / FUTURE PROJECTS =====
   {
     title: "Bank Statement Analyser",
