@@ -99,7 +99,7 @@ const projects = [
     "GIS",
     "Spatial Algorithms"
   ],
-  image: "images/geotheron.svg",
+  image: "images/geotheron.jpeg",
   alt: "Geotheron project preview",
   link: "",
 },
