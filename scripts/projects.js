@@ -48,7 +48,7 @@ const projects = [
     tech: ["Java", "Spring Boot", "REST API"],
     image: "images/to-do.jpg",
     alt: "To-Do List project preview",
-    link: "",
+    link: "https://github.com/andrewmugisa/toDoList",
   },
   {
     title: "Google Chrome password generator",
@@ -70,7 +70,7 @@ const projects = [
     tech: ["HTML", "CSS", "JavaScript"],
     image: "images/profile.jpeg",
     alt: "Personal portfolio website preview",
-    link: "",
+    link: "https://github.com/andrewmugisa/portfolio",
   },
 
   // ===== SCHEDULED PROJECTS =====
@@ -114,7 +114,7 @@ const projects = [
     tech: ["Python", "PostgreSQL", "Data Parsing"],
     image: "images/bank.jpg",
     alt: "Bank Statement Analyser project preview",
-    link: "",
+    link: "https://github.com/andrewmugisa/Bank-Statement-Analyzer",
   },
   {
     title: "Traditional Telephone to Online Call Reception",
@@ -136,7 +136,7 @@ const projects = [
     tech: ["C", "C++", "Python", "IoT", "Microcontrollers"],
     image: "images/car.jpg",
     alt: "Autonomous car project preview",
-    link: "",
+    link: "https://github.com/andrewmugisa/Autonomous-Car-with-Obstacle-Detection",
   },
 
   {
